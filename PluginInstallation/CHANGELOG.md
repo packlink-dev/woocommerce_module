@@ -3,6 +3,10 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/).
 
+## [v4.4.9](https://github.com/packlink-dev/woocommerce_module/compare/v4.4.8...v4.4.9) - 2026-11-23
+### Added
+- Simulated prices: the shipping prices of every Packlink PRO plan for a sample parcel, shown next to the login and registration forms for merchants without an account and under "Discover our rates" on My shipping services for connected merchants (PREMIUM merchants see none). Requires integration-core 4.5.0
+
 ## [v4.4.8](https://github.com/packlink-dev/woocommerce_module/compare/v4.4.7...v4.4.8) - 2026-11-18
 ### Changed
 - "Register free" link in the plugin description no longer carries the unused `tenant_id` parameter
