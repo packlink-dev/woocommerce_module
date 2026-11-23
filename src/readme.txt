@@ -3,8 +3,8 @@ Contributors: packlink
 Tags: shipping, delivery, carrier, order, package
 Requires at least: 4.7
 Requires PHP: 7.0
-Tested up to: 7.0.3
-Stable tag: 4.4.7
+Tested up to: 7.1.4
+Stable tag: 4.4.8
 License: LICENSE-2.0
 License URI: http://www.apache.org/licenses/LICENSE-2.0
 
@@ -45,7 +45,7 @@ Join 20,000+ online stores already using Packlink PRO and start optimizing your 
 <li><strong>Dedicated Local Support:</strong> Get expert help from a single point of contact.</li>
 </ul>
 
-**<a href="https://pro.packlink.com/authentication/en-GB/woocommerce/register?tenant_id=PACKLINKPRO" target="_blank" title="Subscription">Register free</a> in Packlink PRO and get started!**
+**<a href="https://pro.packlink.com/authentication/en-GB/woocommerce/register" target="_blank" title="Subscription">Register free</a> in Packlink PRO and get started!**
 
 
 == Installation ==
@@ -94,11 +94,19 @@ Click <a href="https://support-pro.packlink.com/hc/es-es/articles/210158585" tar
 
 == Changelog ==
 
+#### 4.4.8 - November 18th, 2026
+
+**Updates**
+
+- Update the "Register free" link in the plugin description to drop the unused tenant_id parameter
+- Declare compatibility with WooCommerce 11.3.0
+
 #### 4.4.7 - October 29th, 2026
 
 **Updates**
 
 - Fix Packlink PRO staying active after WooCommerce was deactivated, with its page showing "Unknown error" and rejecting a valid API key; the plugin now deactivates itself and explains that it requires WooCommerce
+- Declare compatibility with WordPress 7.1.4 and WooCommerce 11.2.2
 
 #### 4.4.6 - October 23rd, 2026
 
