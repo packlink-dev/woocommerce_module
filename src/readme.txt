@@ -94,7 +94,7 @@ Click <a href="https://support-pro.packlink.com/hc/es-es/articles/210158585" tar
 
 == Changelog ==
 
-#### 4.4.9 - November 25th, 2026
+#### 4.4.9 - December 1st, 2026
 
 **Updates**
 
