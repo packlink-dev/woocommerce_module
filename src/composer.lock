@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "92e08c3b33400221369d3ca1bf23cc7e",
+    "content-hash": "af523b675f467d5c1ef9d9997b3c9c8f",
     "packages": [
         {
             "name": "iio/libmergepdf",
@@ -1870,5 +1870,5 @@
     "platform-overrides": {
         "php": "7.0.8"
     },
-    "plugin-api-version": "2.11.0"
+    "plugin-api-version": "2.9.0"
 }

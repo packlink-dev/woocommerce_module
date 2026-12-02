@@ -1,7 +1,11 @@
 *** Packlink PRO Changelog ***
 
-2026-11-23 - version 4.4.9
+2026-12-02 - version 4.4.10
 - Show the Packlink PRO shipping prices of every plan for a sample parcel, next to the login and registration forms and under "Discover our rates" on My shipping services
+
+2026-12-01 - version 4.4.9
+- Fix carrier logos not showing in the plugin and at checkout when the stored logo address contained a repeated "packlink/" path segment; the update repairs the stored addresses
+- Fix the 2.3.0 data migration doubling the logo path and clearing custom service prices when it runs again
 
 2026-11-18 - version 4.4.8
 - Update the "Register free" link in the plugin description to drop the unused tenant_id parameter

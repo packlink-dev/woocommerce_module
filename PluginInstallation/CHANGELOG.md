@@ -3,9 +3,14 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/).
 
-## [v4.4.9](https://github.com/packlink-dev/woocommerce_module/compare/v4.4.8...v4.4.9) - 2026-11-23
+## [v4.4.10](https://github.com/packlink-dev/woocommerce_module/compare/v4.4.9...v4.4.10) - 2026-12-02
 ### Added
 - Simulated prices: the shipping prices of every Packlink PRO plan for a sample parcel, shown next to the login and registration forms for merchants without an account and under "Discover our rates" on My shipping services for connected merchants (PREMIUM merchants see none). Requires integration-core 4.5.0
+
+## [v4.4.9](https://github.com/packlink-dev/woocommerce_module/compare/v4.4.8...v4.4.9) - 2026-12-01
+### Fixed
+- Carrier logos were missing in the plugin and at checkout (404) when the stored logo URL contained a repeated `packlink/` path segment (`resources/packlink/packlink/...`); the update repairs every stored logo URL
+- The 2.3.0 data migration, when it ran again on current data, doubled the logo path and replaced custom service prices with an empty list; it now leaves data that is already migrated unchanged
 
 ## [v4.4.8](https://github.com/packlink-dev/woocommerce_module/compare/v4.4.7...v4.4.8) - 2026-11-18
 ### Changed

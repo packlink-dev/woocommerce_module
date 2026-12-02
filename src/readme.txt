@@ -4,7 +4,7 @@ Tags: shipping, delivery, carrier, order, package
 Requires at least: 4.7
 Requires PHP: 7.0
 Tested up to: 7.1.4
-Stable tag: 4.4.9
+Stable tag: 4.4.10
 License: LICENSE-2.0
 License URI: http://www.apache.org/licenses/LICENSE-2.0
 
@@ -94,11 +94,18 @@ Click <a href="https://support-pro.packlink.com/hc/es-es/articles/210158585" tar
 
 == Changelog ==
 
-#### 4.4.9 - November 23rd, 2026
+#### 4.4.10 - December 2nd, 2026
 
 **Updates**
 
 - Show the Packlink PRO shipping prices of every plan for a sample parcel: next to the login and registration forms for merchants without an account, and under "Discover our rates" on My shipping services for connected merchants
+
+#### 4.4.9 - December 1st, 2026
+
+**Updates**
+
+- Fix carrier logos not showing in the plugin and at checkout when the stored logo address contained a repeated "packlink/" path segment; the update repairs the stored addresses
+- Fix the 2.3.0 data migration doubling the logo path and clearing custom service prices when it runs again
 
 #### 4.4.8 - November 18th, 2026
 

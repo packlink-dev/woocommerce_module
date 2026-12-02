@@ -8,6 +8,7 @@
 use Logeecom\Infrastructure\ORM\RepositoryRegistry;
 use Packlink\BusinessLogic\ShippingMethod\Models\ShippingMethod;
 use Packlink\BusinessLogic\ShippingMethod\Models\ShippingPricePolicy;
+use Packlink\WooCommerce\Components\Utility\Carrier_Logo_Url;
 use Packlink\WooCommerce\Components\Utility\Database;
 
 //@codingStandardsIgnoreStart
@@ -86,7 +87,9 @@ function get_transformed_pricing_policy( array $method ) {
 }
 
 function get_logo_url($method) {
-	return str_replace('/resources/', '/resources/packlink/', $method['logoUrl']);
+	// Not a plain str_replace: this file runs again whenever PACKLINK_VERSION is missing, and a
+	// second replacement turns /resources/packlink/ into /resources/packlink/packlink/ (404).
+	return Carrier_Logo_Url::repair( $method['logoUrl'] );
 }
 } // end: if ( ! function_exists( 'get_current_shipping_methods' ) )
 
@@ -108,6 +111,12 @@ $raw_services = get_current_shipping_methods( $db, $table_name );
 // ***********************************************************************************
 
 foreach ( $raw_services as $index => $service ) {
+	// Only the pre-2.3.0 format has the pricingPolicy key. A method already in the new format keeps
+	// its pricingPolicies; transforming it would replace the merchant's prices with an empty list.
+	if ( ! array_key_exists( 'pricingPolicy', $service ) ) {
+		continue;
+	}
+
 	$raw_services[ $index ]['pricingPolicies'] = get_transformed_pricing_policy( $service );
 }
 
