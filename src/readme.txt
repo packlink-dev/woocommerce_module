@@ -94,11 +94,12 @@ Click <a href="https://support-pro.packlink.com/hc/es-es/articles/210158585" tar
 
 == Changelog ==
 
-#### 4.4.10 - December 2nd, 2026
+#### 4.4.10 - December 3rd, 2026
 
 **Updates**
 
 - Show the Packlink PRO shipping prices of every plan for a sample parcel: next to the login and registration forms for merchants without an account, and under "Discover our rates" on My shipping services for connected merchants
+- Quote the prices of a connected merchant for the default parcel of its Packlink account; a merchant without a default parcel keeps the sample parcel
 
 #### 4.4.9 - December 1st, 2026
 
