@@ -66,12 +66,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:packlink-dev/ecommerce_module_core.git",
-                "reference": "e09c5a8fbfa27f3865ec6ecdd413d6f470e67395"
+                "reference": "7abf576f22459bd8029a1b3937c96a76e5fc3056"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/packlink-dev/ecommerce_module_core/zipball/e09c5a8fbfa27f3865ec6ecdd413d6f470e67395",
-                "reference": "e09c5a8fbfa27f3865ec6ecdd413d6f470e67395",
+                "url": "https://api.github.com/repos/packlink-dev/ecommerce_module_core/zipball/7abf576f22459bd8029a1b3937c96a76e5fc3056",
+                "reference": "7abf576f22459bd8029a1b3937c96a76e5fc3056",
                 "shasum": ""
             },
             "require": {
@@ -113,7 +113,7 @@
                 "proprietary"
             ],
             "description": "Packlink integrations core library",
-            "time": "2026-12-02T11:11:20+00:00"
+            "time": "2026-12-03T11:59:47+00:00"
         },
         {
             "name": "setasign/fpdf",
