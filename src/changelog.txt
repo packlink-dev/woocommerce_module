@@ -1,5 +1,9 @@
 *** Packlink PRO Changelog ***
 
+2026-12-03 - version 4.4.10
+- Show the Packlink PRO shipping prices of every plan for a sample parcel, next to the login and registration forms and under "Discover our rates" on My shipping services
+- Quote the prices of a connected merchant for the default parcel of its Packlink account; a merchant without a default parcel keeps the sample parcel
+
 2026-12-01 - version 4.4.9
 - Fix carrier logos not showing in the plugin and at checkout when the stored logo address contained a repeated "packlink/" path segment; the update repairs the stored addresses
 - Fix the 2.3.0 data migration doubling the logo path and clearing custom service prices when it runs again
