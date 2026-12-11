@@ -98,7 +98,7 @@ Click <a href="https://support-pro.packlink.com/hc/es-es/articles/210158585" tar
 
 **Updates**
 
-- "Register me" opens the Packlink PRO registration page for the selected country in a new tab, since accounts can only be created on Packlink PRO
+- "Register me" opens the Packlink PRO registration page for the selected country in a new tab, in the admin language, since accounts can only be created on Packlink PRO
 - Remove the embedded registration form
 
 #### 4.4.10 - December 3rd, 2026

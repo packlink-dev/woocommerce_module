@@ -5,7 +5,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/).
 
 ## [v4.5.0](https://github.com/packlink-dev/woocommerce_module/compare/v4.4.10...v4.5.0) - 2026-12-11
 ### Changed
-- "Register me" opens the Packlink PRO registration page for the selected country in a new tab, because Packlink accounts can only be created on Packlink PRO (multi-factor authentication). Requires integration-core 4.6.0
+- "Register me" opens the Packlink PRO registration page for the selected country in a new tab, in the admin language (Spanish, Italian, French, German or English; any other language uses the language of the country's Packlink PRO site), because Packlink accounts can only be created on Packlink PRO (multi-factor authentication). Requires integration-core 4.6.0
 ### Removed
 - The embedded registration form and its admin endpoint
 
