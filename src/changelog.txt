@@ -1,5 +1,9 @@
 *** Packlink PRO Changelog ***
 
+2026-12-11 - version 4.5.0
+- "Register me" opens the Packlink PRO registration page for the selected country in a new tab, since accounts can only be created on Packlink PRO
+- Remove the embedded registration form
+
 2026-12-03 - version 4.4.10
 - Show the Packlink PRO shipping prices of every plan for a sample parcel, next to the login and registration forms and under "Discover our rates" on My shipping services
 - Quote the prices of a connected merchant for the default parcel of its Packlink account; a merchant without a default parcel keeps the sample parcel

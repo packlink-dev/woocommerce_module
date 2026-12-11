@@ -4,7 +4,7 @@ Tags: shipping, delivery, carrier, order, package
 Requires at least: 4.7
 Requires PHP: 7.0
 Tested up to: 7.1.4
-Stable tag: 4.4.10
+Stable tag: 4.5.0
 License: LICENSE-2.0
 License URI: http://www.apache.org/licenses/LICENSE-2.0
 
@@ -93,6 +93,13 @@ Click <a href="https://support-pro.packlink.com/hc/es-es/articles/210158585" tar
 
 
 == Changelog ==
+
+#### 4.5.0 - December 11th, 2026
+
+**Updates**
+
+- "Register me" opens the Packlink PRO registration page for the selected country in a new tab, since accounts can only be created on Packlink PRO
+- Remove the embedded registration form
 
 #### 4.4.10 - December 3rd, 2026
 
