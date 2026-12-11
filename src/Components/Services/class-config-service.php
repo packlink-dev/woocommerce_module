@@ -71,6 +71,15 @@ class Config_Service extends Configuration {
 	}
 
 	/**
+	 * Returns the onboarding product for the Packlink PRO registration URL.
+	 *
+	 * @return string
+	 */
+	public function getOnboardingProduct() {
+		return 'woocommerce';
+	}
+
+	/**
 	 * Gets the current version of the integrated e-commerce system.
 	 *
 	 * @return string The version number.

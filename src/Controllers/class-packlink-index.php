@@ -60,7 +60,6 @@ class Packlink_Index extends Packlink_Base_Controller {
 			'Module_State',
 			'Login',
 			'Regions',
-			'Register',
 			'Onboarding_State',
 			'Parcel',
 			'Warehouse',

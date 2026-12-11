@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "af523b675f467d5c1ef9d9997b3c9c8f",
+    "content-hash": "676c1da43daedd84a3664fc5b569774c",
     "packages": [
         {
             "name": "iio/libmergepdf",
@@ -62,16 +62,16 @@
         },
         {
             "name": "packlink/integration-core",
-            "version": "v4.5.0",
+            "version": "v4.6.0",
             "source": {
                 "type": "git",
                 "url": "git@github.com:packlink-dev/ecommerce_module_core.git",
-                "reference": "7abf576f22459bd8029a1b3937c96a76e5fc3056"
+                "reference": "2be47d3a320be6aab04d29937ae15869e217bbc9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/packlink-dev/ecommerce_module_core/zipball/7abf576f22459bd8029a1b3937c96a76e5fc3056",
-                "reference": "7abf576f22459bd8029a1b3937c96a76e5fc3056",
+                "url": "https://api.github.com/repos/packlink-dev/ecommerce_module_core/zipball/2be47d3a320be6aab04d29937ae15869e217bbc9",
+                "reference": "2be47d3a320be6aab04d29937ae15869e217bbc9",
                 "shasum": ""
             },
             "require": {
@@ -113,7 +113,7 @@
                 "proprietary"
             ],
             "description": "Packlink integrations core library",
-            "time": "2026-12-03T11:59:47+00:00"
+            "time": "2026-12-11T14:59:12+00:00"
         },
         {
             "name": "setasign/fpdf",
@@ -1857,7 +1857,7 @@
     ],
     "aliases": [],
     "minimum-stability": "stable",
-    "stability-flags": {},
+    "stability-flags": [],
     "prefer-stable": false,
     "prefer-lowest": false,
     "platform": {
@@ -1866,9 +1866,9 @@
         "ext-curl": "*",
         "ext-zip": "*"
     },
-    "platform-dev": {},
+    "platform-dev": [],
     "platform-overrides": {
         "php": "7.0.8"
     },
-    "plugin-api-version": "2.11.0"
+    "plugin-api-version": "2.6.0"
 }

@@ -3,6 +3,12 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/).
 
+## [v4.5.0](https://github.com/packlink-dev/woocommerce_module/compare/v4.4.10...v4.5.0) - 2026-12-11
+### Changed
+- "Register me" opens the Packlink PRO registration page for the selected country in a new tab, in the admin language (Spanish, Italian, French, German or English; any other language uses the language of the country's Packlink PRO site), because Packlink accounts can only be created on Packlink PRO (multi-factor authentication). Requires integration-core 4.6.0
+### Removed
+- The embedded registration form and its admin endpoint
+
 ## [v4.4.10](https://github.com/packlink-dev/woocommerce_module/compare/v4.4.9...v4.4.10) - 2026-12-03
 ### Added
 - Simulated prices: the shipping prices of every Packlink PRO plan for a sample parcel, shown next to the login and registration forms for merchants without an account and under "Discover our rates" on My shipping services for connected merchants (PREMIUM merchants see none). Requires integration-core 4.5.0
