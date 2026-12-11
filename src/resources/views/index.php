@@ -85,16 +85,8 @@ try {
 			const pageConfiguration = {
 				'login': {
 					submit: "<?php echo Shop_Helper::get_controller_url( 'Login', 'login' ); //phpcs:ignore ?>",
-					listOfCountriesUrl: "<?php echo Shop_Helper::get_controller_url( 'Regions', 'get_regions' ); //phpcs:ignore ?>",
+					listOfCountriesUrl: "<?php echo Shop_Helper::get_controller_url( 'Regions', 'get_registration_links' ); //phpcs:ignore ?>",
 					logoPath: "", // Not used. Logos are retrieved based on the base resource url.
-					simulatedPricesDataUrl: "<?php echo Shop_Helper::get_controller_url( 'Simulated_Prices', 'get_data' ); //phpcs:ignore ?>",
-					simulatedPricesSearchUrl: "<?php echo Shop_Helper::get_controller_url( 'Simulated_Prices', 'search' ); //phpcs:ignore ?>",
-					simulatedPricesLocationSearchUrl: "<?php echo Shop_Helper::get_controller_url( 'Warehouse', 'search_postal_codes' ); //phpcs:ignore ?>",
-					simulatedPricesConfiguration: <?php echo wp_json_encode( $packlink_simulated_prices ); ?>
-				},
-				'register': {
-					getRegistrationData: "<?php echo Shop_Helper::get_controller_url( 'Register', 'get' ); //phpcs:ignore ?>",
-					submit: "<?php echo Shop_Helper::get_controller_url( 'Register', 'submit' ); //phpcs:ignore ?>",
 					simulatedPricesDataUrl: "<?php echo Shop_Helper::get_controller_url( 'Simulated_Prices', 'get_data' ); //phpcs:ignore ?>",
 					simulatedPricesSearchUrl: "<?php echo Shop_Helper::get_controller_url( 'Simulated_Prices', 'search' ); //phpcs:ignore ?>",
 					simulatedPricesLocationSearchUrl: "<?php echo Shop_Helper::get_controller_url( 'Warehouse', 'search_postal_codes' ); //phpcs:ignore ?>",
@@ -190,9 +182,6 @@ try {
 					templates: {
 						'pl-login-page': {
 							'pl-main-page-holder': <?php echo $data['templates']['login']; //phpcs:ignore ?>
-						},
-						'pl-register-page': {
-							'pl-main-page-holder': <?php echo $data['templates']['register']; //phpcs:ignore ?>
 						},
 						'pl-register-modal': <?php echo $data['templates']['register-modal']; //phpcs:ignore ?>
 						,

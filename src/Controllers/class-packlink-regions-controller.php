@@ -7,7 +7,7 @@
 
 namespace Packlink\WooCommerce\Controllers;
 
-use Packlink\BusinessLogic\Controllers\RegistrationRegionsController;
+use Packlink\BusinessLogic\Controllers\RegistrationLinkController;
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit; // Exit if accessed directly.
@@ -20,9 +20,9 @@ if ( ! defined( 'ABSPATH' ) ) {
  */
 class Packlink_Regions_Controller extends Packlink_Base_Controller {
 	/**
-	 * Registration regions controller.
+	 * Registration link controller.
 	 *
-	 * @var RegistrationRegionsController
+	 * @var RegistrationLinkController
 	 */
 	private $controller;
 
@@ -30,13 +30,13 @@ class Packlink_Regions_Controller extends Packlink_Base_Controller {
 	 * Packlink_Regions_Controller constructor.
 	 */
 	public function __construct() {
-		$this->controller = new RegistrationRegionsController();
+		$this->controller = new RegistrationLinkController();
 	}
 
 	/**
-	 * Retrieves available registration regions.
+	 * Retrieves available registration regions, each with its Packlink PRO registration URL.
 	 */
-	public function get_regions() {
-		$this->return_dto_entities_response( $this->controller->getRegions() );
+	public function get_registration_links() {
+		$this->return_json( $this->controller->getRegistrationLinks() );
 	}
 }
